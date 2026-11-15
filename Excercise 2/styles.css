@@ -1,0 +1,20 @@
+.odd{
+    background-color: rgb(221, 122, 139);
+    size: 24px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+    .one {
+        color: rgb(0, 0, 255);
+        font-size: 48px;
+    }
+    .cool {
+        background-color: rgb(221, 122, 139);
+        font-size: 48px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    #another{
+        background-color: rgb(173, 255, 47);
+        font-weight: bold;
+        font-size: 32px;
+    }
+
