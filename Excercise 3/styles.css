@@ -1,0 +1,12 @@
+.button {
+    background-color:black;
+    color: white;
+    font-size: 28px;
+    font-family: 'Times New Roman', Times, Helvetica, sans-serif;    
+}
+.buttony {
+    background-color: yellow;
+    color: black;
+    font-family:'Times New Roman', Times, Helvetica, sans-serif;
+    font-size: 28px;
+}
